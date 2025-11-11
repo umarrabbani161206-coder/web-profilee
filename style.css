@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+}
+
+.cv-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.left-column {
+    width: 35%;
+    background-color: #123456; /* Warna biru tua */
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.right-column {
+    width: 65%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 10px;
+    border: 3px solid white;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.name-title h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #123456;
+}
+
+.name-title p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.hobbies {
+    list-style: none;
+    padding: 0;
+}
+
+.hobbies li {
+    margin-bottom: 5px;
+}
+
+.skill {
+    margin-bottom: 10px;
+}
+
+.bar {
+    background-color: #ccc;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 10px;
+    background-color: gold;
+    border-radius: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
